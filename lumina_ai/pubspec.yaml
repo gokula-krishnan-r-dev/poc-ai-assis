@@ -1,0 +1,83 @@
+name: lumina_ai
+description: "Lumina AI - Your Intelligent Marketing Assistant"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  
+  # State Management - BLoC
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  
+  # Dependency Injection
+  get_it: ^8.0.2
+  injectable: ^2.4.4
+  
+  # Network & API
+  dio: ^5.7.0
+  json_annotation: ^4.9.0
+  http: ^1.2.2
+  
+  # Local Storage
+  shared_preferences: ^2.3.3
+  flutter_secure_storage: ^9.2.2
+  
+  # Authentication
+  google_sign_in: ^6.2.2
+  sign_in_with_apple: ^6.1.3
+  
+  # UI & Animations
+  animations: ^2.0.11
+  lottie: ^3.1.3
+  shimmer: ^3.0.0
+  flutter_animate: ^4.5.0
+  animated_text_kit: ^4.2.2
+  
+  # Image & Media
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  file_picker: ^8.1.6
+  
+  # Utils
+  intl: ^0.20.1
+  timeago: ^3.7.0
+  url_launcher: ^6.3.1
+  permission_handler: ^11.3.1
+  speech_to_text: ^7.3.0
+  
+  # In-App Purchase
+  in_app_purchase: ^3.2.1
+  
+  # Payment Gateway
+  flutter_stripe: ^11.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+  # Code Generation
+  build_runner: ^2.4.13
+  injectable_generator: ^2.6.2
+  json_serializable: ^6.8.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
